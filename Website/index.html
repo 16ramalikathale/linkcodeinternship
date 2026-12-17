@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CraveHouse | Food Ordering</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+
+<header>
+    <a href="#" class="logo" data-page="home">CraveHouse<span>.</span></a>
+
+    <nav>
+        <button type="button" data-page="home">Home</button>
+        <button type="button" data-page="menu">Menu</button>
+        <button type="button" data-page="history">My Orders</button>
+        <button type="button" data-page="cart">
+            Cart (<span id="cart-count">0</span>)
+        </button>
+        <button type="button" id="theme-toggle" class="theme-toggle">
+            🌙 Dark
+        </button>
+    </nav>
+</header>
+
+<main>
+
+    <!-- HOME PAGE -->
+    <section id="home" class="page active">
+
+        <div class="hero">
+            <div class="hero-content">
+                <span class="tagline">FRESH • TASTY • DELICIOUS</span>
+
+                <h1>Good Food.<br>Good Mood.</h1>
+
+                <p>
+                    Delicious food made with love.
+                    Order your favourites today!
+                </p>
+
+                <button class="primary-btn" data-page="menu">
+                    Explore Menu →
+                </button>
+            </div>
+        </div>
+
+        <div class="section-heading">
+            <h2>Why Choose CraveHouse?</h2>
+            <p>Good food, great experiences.</p>
+        </div>
+
+        <div class="features">
+            <div class="feature">
+                <h3>🥗 Fresh Food</h3>
+                <p>Fresh ingredients and delicious meals.</p>
+            </div>
+
+            <div class="feature">
+                <h3>🚀 Quick Service</h3>
+                <p>Convenient and easy ordering.</p>
+            </div>
+
+            <div class="feature">
+                <h3>❤️ Made With Love</h3>
+                <p>Every dish prepared with care.</p>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- MENU PAGE -->
+    <section id="menu" class="page">
+
+        <div class="section-heading">
+            <h1>Our Menu</h1>
+            <p>Choose your favourite food.</p>
+        </div>
+
+        <div class="menu-controls">
+            <input
+                id="search"
+                type="search"
+                placeholder="Search food..."
+            >
+
+            <select id="sort">
+                <option value="default">Sort By</option>
+                <option value="low">Price: Low to High</option>
+                <option value="high">Price: High to Low</option>
+            </select>
+        </div>
+
+        <div id="categories" class="categories"></div>
+
+        <div id="food-grid" class="food-grid"></div>
+
+        <p id="no-food" hidden>No food found!</p>
+
+    </section>
+
+
+    <!-- CART PAGE -->
+    <section id="cart" class="page">
+
+        <div class="section-heading">
+            <h1>Your Cart</h1>
+            <p>Review your selected items.</p>
+        </div>
+
+        <div class="cart-layout">
+
+            <div id="cart-items"></div>
+
+            <div class="cart-summary">
+                <h2>Order Summary</h2>
+
+                <p>
+                    Total:
+                    ₹<strong id="cart-total">0</strong>
+                </p>
+
+                <button
+                    type="button"
+                    id="checkout-btn"
+                    class="primary-btn full">
+                    Proceed to Checkout
+                </button>
+
+                <button
+                    type="button"
+                    class="secondary-btn full"
+                    data-page="menu">
+                    Continue Shopping
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CHECKOUT PAGE -->
+    <section id="checkout" class="page">
+
+        <div class="section-heading">
+            <h1>Checkout</h1>
+            <p>Enter your delivery details.</p>
+        </div>
+
+        <div class="checkout-box">
+
+            <form id="checkout-form" novalidate>
+
+                <label for="customer-name">Full Name</label>
+                <input
+                    id="customer-name"
+                    type="text"
+                    placeholder="Your name"
+                    required
+                >
+
+                <label for="customer-phone">Mobile Number</label>
+                <input
+                    id="customer-phone"
+                    type="tel"
+                    maxlength="10"
+                    inputmode="numeric"
+                    placeholder="10-digit number"
+                    required
+                >
+
+                <label for="customer-address">Delivery Address</label>
+                <textarea
+                    id="customer-address"
+                    placeholder="Your address"
+                    required></textarea>
+
+                <label for="payment-method">Payment Method</label>
+
+                <select id="payment-method" required>
+                    <option value="">Select Payment</option>
+                    <option value="Cash on Delivery">Cash on Delivery</option>
+                    <option value="UPI (Demo)">UPI (Demo)</option>
+                </select>
+
+                <h3 class="total">
+                    Total: ₹<span id="checkout-total">0</span>
+                </h3>
+
+                <button type="submit" class="primary-btn full">
+                    Place Order
+                </button>
+
+                <button
+                    type="button"
+                    class="secondary-btn full"
+                    data-page="cart">
+                    Back to Cart
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONFIRMATION PAGE -->
+    <section id="confirmation" class="page">
+
+        <div class="confirmation">
+
+            <div class="success">✓</div>
+
+            <h1>Order Confirmed!</h1>
+
+            <p>Your order has been placed successfully.</p>
+
+            <div id="confirmation-details"></div>
+
+            <button class="primary-btn" data-page="menu">
+                Order More
+            </button>
+
+            <button class="secondary-btn" data-page="history">
+                My Orders
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ORDER HISTORY PAGE -->
+    <section id="history" class="page">
+
+        <div class="section-heading">
+            <h1>My Orders</h1>
+            <p>Your previous orders.</p>
+        </div>
+
+        <div id="order-history"></div>
+
+    </section>
+
+</main>
+
+
+<footer>
+    <h2>CraveHouse.</h2>
+    <p>Good Food. Great Moments.</p>
+    <p>© 2026 CraveHouse</p>
+</footer>
+
+</body>
+</html>
