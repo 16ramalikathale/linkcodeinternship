@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form</title>
+</head>
+<body>
+   <table border = "1 px">
+    <form action = "task1.html">
+       <tr>
+           <td colspan="2">Fill the form below</td>
+       </tr>
+       <tr>
+              <td>Name</td>
+              <td><input type="text" name="name"></td>
+       </tr>
+       <tr>
+           <td>Password</td>
+           <td><input type="password" name="password"></td>
+       </tr>
+       <tr>
+              <td>Feedback</td>
+              <td><textarea name="feedback" rows="50" cols="100"></textarea></td>
+       </tr>
+        <tr>
+                  <td>Gender</td>
+                  <td><input type="radio" name="gender" value="male">Male
+                    <input type="radio" name="gender" value="female">Female
+                  </td>
+        </tr>
+        <tr>
+                  <td>Subject</td>
+                  <td><input type="checkbox" name="subjects" value="Web">Web
+                    <input type="checkbox" name="subjects" value="Math">Math
+                    <input type="checkbox" name="subjects" value="Graphics">Graphics
+                    <input type="checkbox" name="subjects" value="English">English
+                  </td>
+        </tr>
+        <tr>
+            <td></td>
+            <td><input type="reset" value="Reset"><input type="submit" value="Submit"></td>
+       </form>
+   </table>
+</body>
+</html>
