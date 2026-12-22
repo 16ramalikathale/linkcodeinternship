@@ -1,0 +1,33 @@
+#Harry {
+    height: 350px;
+    width: 350px;
+    border: 1px solid black;
+    margin: 20px;
+    display: inline-block;
+    border-radius: 10px;
+    background-color: maroon;
+    color: aliceblue;
+}
+#Hermione {
+    height: 350px;
+    width: 350px;
+    border: 1px solid black;
+    margin: 20px;
+    display: inline-block;
+    border-radius : 10px;
+    background-color: beige;
+    color: black;
+}
+#Ron {
+    height: 350px;
+    width: 350px;
+    border: 1px solid black;
+    margin: 20px;
+    display: inline-block;
+    border-radius : 10px;
+    background-color: rgb(2, 65, 2);
+    color: aliceblue;
+}
+body {
+    background-color : rgb(8, 6, 54);
+}
