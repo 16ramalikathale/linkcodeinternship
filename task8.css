@@ -1,0 +1,41 @@
+#b1 {
+    margin : 200px;
+    height: 500px;
+    width: 500px;
+    border : 2px solid white;
+    border-radius:40px;
+    background-image : radial-gradient(circle at 30% 107%,#fdf497 0%,
+  #fdf497 5%,
+  #fd5949 45%,
+  #d6249f 60%,
+  #285AEB 90%);
+}
+
+#b2 {
+    margin-left: 82px;
+    margin-top: 81px;
+    margin-bottom: 100px;
+    margin-right: 100px;
+    height: 300px;
+    width: 300px;
+    border: 25px solid white;
+    border-radius: 40px;
+}
+
+#b4 {
+    margin-left: 211px;
+    margin-top: 20px;
+    height: 20px;
+    width: 20px;
+    border: 25px solid white;
+    background-color:white;
+    border-radius: 50%;
+}
+#b3 {
+    margin-left: 43px;
+    margin-top: -25px;
+    height: 150px;
+    width: 150px;
+    border: 25px solid white;
+    border-radius: 50%;
+}

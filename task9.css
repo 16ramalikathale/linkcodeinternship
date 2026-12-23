@@ -1,0 +1,8 @@
+#circle {
+    margin : 200px;
+    height: 500px;
+    width: 500px;   
+    border-radius: 50%;
+    border : 1px solid;
+    background-image : conic-gradient(red 0deg ,red 45deg, green 45deg, green 90deg, darkblue 90deg, darkblue 135deg, orange 135deg, orange 180deg, yellow 180deg, yellow 225deg, black 225deg, black 270deg, pink 270deg, pink 315deg, lightblue 315deg, lightblue 360deg);
+}

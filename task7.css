@@ -1,0 +1,100 @@
+.box
+ {
+    height:200px;
+    width:200px;
+    margin:20px;
+    display:inline-block;
+
+ }
+ #c1 {
+    border-radius: 10px;
+    border-top: 3px solid red;
+    border-left: 3px solid blue;
+    border-right: 3px solid orange;
+    border-bottom: 3px solid green;
+}
+#c2
+{
+    border-radius:15px;
+    border-top: 10px solid red;
+    border-left: 10px solid blue;
+    border-right: 10px solid orange;
+    border-bottom: 10px solid green;
+}
+#c3
+{
+    border-radius: 50px;
+    border-top: 10px solid red;
+    border-left: 10px solid blue;
+    border-right: 10px solid orange;
+    border-bottom: 10px solid green;
+}
+#c4
+{
+    border-radius: 70px;
+    border-top: 10px solid red;
+    border-left: 10px solid blue;
+    border-right: 10px solid orange;
+    border-bottom: 10px solid green;
+}
+#c5
+{
+    border-radius: 30px;
+    border-top-right-radius: 100px;
+    border-top: 10px solid red;
+    border-left: 10px solid blue;
+    border-right: 10px solid orange;
+    border-bottom: 10px solid green;
+}
+#c6
+{
+    border-radius: 30px;
+    border-top-right-radius: 100px;
+    border-bottom-left-radius: 150px;
+    border-top: 5px solid red;
+    border-left: 30px solid blue;
+    border-right: 2px solid orange;
+    border-bottom: 10px solid green;
+}
+#c7
+{
+    border-radius: 50%;
+    border-top: 10px solid red;
+    border-left: 10px solid blue;
+    border-right: 10px solid orange;
+    border-bottom: 10px solid green;
+}
+#c8
+{
+    border-radius: 30px;
+    border-top-left-radius: 130px;
+    border-top-right-radius: 130px;
+    border-top: 10px solid red;
+    border-left: 10px solid blue;
+    border-right: 10px solid orange;
+    border-bottom: 10px solid green;
+
+}
+#c9
+{
+    border-radius: 30px;
+    border-top: 40px solid red;
+    border-left: 40px solid blue;
+    border-right: 40px solid orange;
+    border-bottom: 40px solid green;
+}
+#c10
+{
+border-radius: 30px;
+    border-top: 80px solid red;
+    border-left: 80px solid blue;
+    border-right: 80px solid orange;
+    border-bottom: 80px solid green;
+}
+.head {
+    text-align: center;
+}
+#con
+{
+    text-align: center;
+}
