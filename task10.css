@@ -1,0 +1,39 @@
+.box {
+    height : 300px;
+    width: 200px;
+    display : inline-block;
+    border : 1px solid;
+}
+
+#box1, #box3, #box5, #box7, #box9 {
+    background-image : url("hermione.jpg");
+    background-size : cover;
+    position : relative;
+    top : 300px;
+
+}
+
+#box2, #box4, #box6, #box8 {
+    background-image : url("harry.jpg");
+    background-size : cover;
+}
+
+#box10, #box12,  #box14, #box16, #box18 {
+    background-image : url("hermione.jpg");
+    background-size : cover;
+    position : relative;
+    top : 600px;
+
+}
+
+#box11, #box13, #box15, #box17 {
+    background-image : url("harry.jpg");
+    background-size : cover;
+    position : relative;
+    top: 300px;
+    
+}
+
+body {
+    background-color : black;
+}
