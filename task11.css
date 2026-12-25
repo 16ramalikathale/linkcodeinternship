@@ -1,0 +1,98 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+    background: black;
+}
+
+.container {
+    min-height: 100vh;
+    background: linear-gradient(#000a, #000a), url("netflix.jpg") center/cover no-repeat;
+}
+
+#d1 {
+    max-width: 1400px;
+    height: 90px;
+    margin: auto;
+    padding: 0 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#i1 {
+    width: 150px;
+}
+
+.header-right, form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#lang, #i {
+    background: #222b;
+    color: white;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    padding: 12px;
+}
+
+#b1, #b2 {
+    background: #e50914;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#b1 {
+    text-decoration: none;
+    font-size: 14px;
+}
+
+#d2 {
+    max-width: 850px;
+    margin: 100px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+#h {
+    font-size: 55px;
+    margin-bottom: 25px;
+}
+
+#p {
+    font-size: 20px;
+}
+
+.description {
+    font-size: 17px;
+    margin: 25px 0;
+}
+
+form {
+    justify-content: center;
+}
+
+#i {
+    width: 400px;
+    height: 56px;
+    font-size: 17px;
+}
+
+#b2 {
+    height: 56px;
+    font-size: 20px;
+}
+
+#b1:hover, #b2:hover {
+    background: #c11119;
+}
