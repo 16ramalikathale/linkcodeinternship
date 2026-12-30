@@ -1,0 +1,125 @@
+.main {
+    height: 100vh;
+    width: 100vw;
+}
+
+nav {
+    width : 185vh;
+    height : 10vw;
+    background-color:rgb(242, 240, 240) ;
+    border : 2px solid whitesmoke;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 1px 6px 5px grey;
+}
+
+h1{
+    width: 75px;
+    display: flex;
+    justify-content: space around;
+    align-self: center;
+    margin-left: 120px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+ul {
+    color: black;
+    font-size: 20px;
+    text-decoration: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    width: 700px;
+    justify-content: space-around;
+    display: flex;
+    list-style: none;
+}
+
+.grid {
+    margin-top: 20px;
+    border: 2px solid;
+    height : 80vh;
+    width: 185vh;
+    display: grid;
+    grid-template-columns: 3fr 2fr 2fr;
+    grid-template-rows: 3fr 2fr;
+    gap : 20px;
+
+}
+
+.box {
+    border : 1px solid;
+}
+
+#box1 {
+    grid-row: 1/3;
+    background: linear-gradient(#000a, #000a), url("shopping image.jpg") center/cover no-repeat;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color : white;
+    text-align: center;
+}
+
+#b1h2 {
+    margin-top : 250px;
+}
+
+
+button {
+    background: none;
+    color: white;
+}
+
+#box2 {
+    grid-row : 1/2;
+    grid-column : 2/3;
+    background: linear-gradient(#000a, #000a), url("women shopping.jpg") center/cover no-repeat;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color : white;
+    text-align: center;
+}
+
+#b2h2 {
+    margin-top : 125px;
+}
+
+#box3 {
+    grid-row : 1/2;
+    grid-column : 3/4;
+    background: linear-gradient(#000a, #000a), url("men shopping.jpg") center/cover no-repeat;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color : white;
+    text-align: center;
+}
+
+#b3h2 {
+    margin-top : 125px;
+}
+
+#box4 {
+    grid-row: 2/3;
+    grid-column: 2/3;
+    background: linear-gradient(#000a, #000a), url("kids shopping.jpg") center/cover no-repeat;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color : white;
+    text-align: center;
+}
+
+#b4h2 {
+    margin-top: 60px;
+}
+
+#box5 {
+    grid-column: 3/4;
+    background: linear-gradient(#000a, #000a), url("accessories.jpg") center/cover no-repeat;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color : white;
+    text-align : center;
+}
+
+#b5h2 {
+    margin-top : 60px;
+}

@@ -1,0 +1,50 @@
+.parent {
+    height : 80vh;
+    width: 80vw;
+    border : 1px solid;
+    display : grid;
+    grid-template-columns: 1fr 1fr 0.5fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.child {
+    background-color :  red;
+    font-size: 60px;
+}
+
+#child1 {
+    grid-row: 1/3;
+}
+
+#child7 {
+    grid-row: 3/5;
+}
+
+#child6 {
+    grid-column: 5/6;
+    grid-row: 2/5;
+}
+
+#child2 {
+    grid-column: 2/4;
+}
+
+#child3 {
+    grid-column : 4/6;
+    grid-row: 1/2;
+}
+#child4 {
+    grid-row: 2/4;
+    grid-column: 2/3;
+}
+
+#child5 {
+    grid-column: 3/5;
+    grid-row: 2/4;
+}
+
+#child9 {
+    grid-column : 2/4;
+    grid-row: 4/5;
+}

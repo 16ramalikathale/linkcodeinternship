@@ -1,0 +1,91 @@
+*{
+    margin-top : 0px;
+}
+
+.main {
+    height: 750px;
+    width: 100%;
+     background-image: linear-gradient(135deg,
+    purple ,rgb(168, 73, 168),
+    rgb(202, 128, 202), 
+    rgb(226, 181, 226));
+} 
+
+#title{
+  font-family: "Rubik Spray Paint", system-ui;
+  font-weight: 400;
+  font-style: bold;
+  font-family: "Luckiest Guy", cursive;
+  font-weight: 400;
+  font-style: bold;
+  display: flex;
+  justify-content: center;
+}
+
+.box {
+    margin-left : 70px;
+    margin-top: 50px;
+    height : 150px;
+    width : 300px;
+    border: 5px solid white;
+    border-radius: 40px;
+    display : flex;
+    justify-content: space-between;
+    justify-content: center;
+    display: inline-block;
+    background-color:rgb(223, 190, 223);
+    text-align: center;
+    color : white;
+}
+
+#card1:hover{
+    box-shadow: 1px 6px 5px black;
+}
+
+#card2:hover {
+    transform : translateY(-10px);
+}
+
+#card3:hover {
+    transform : rotate(75deg);
+}
+
+#card4:hover {
+    transform: scale(0.5);
+}
+
+#card5:hover {
+    transform: scale(2);
+}
+
+#card6:hover  {
+    animation: pulse infinite 1s ;
+}
+
+#card7:hover {
+    transform: skewX(20deg);
+}
+
+#card8:hover {
+    transform : translateY(-10px);
+    transform: scale(1.2);
+}
+
+#card9:hover {
+    animation: crazy 1s infinite;
+}
+
+@keyframes crazy {
+    0% { transform: rotate(0deg); }
+    50% { transform: rotate(180deg) scale(1.2); }
+    100% { transform: rotate(360deg); }
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1.5);
+    }
+    100% {
+        transform: scale(1);
+    }
+}

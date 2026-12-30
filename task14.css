@@ -1,0 +1,52 @@
+
+nav {
+    margin-top: 30px;
+    width : 100%;
+    height : 100px;
+    background-color:rgb(242, 240, 240) ;
+    border : 2px solid whitesmoke;
+    display: flex;
+    background-image : linear-gradient(to right,rgb(229, 182, 189), rgb(196, 149, 196), skyblue, rgb(155, 185, 155));
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 40px;
+    position: fixed;
+    box-shadow: 1px 6px 5px grey;
+}
+
+h1 {
+    width: 100px;
+    display: flex;
+    justify-content : space-around;
+    align-self: center;
+    margin-left: 120px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+
+h1 img {
+    height: 30px;
+    width: 30px;
+    margin-top: 20px;
+}
+ul {
+    color: black;
+    font-size: 30px;
+    text-decoration: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    width : 500px;
+    justify-content : space-around;
+    display: flex;
+    list-style: none;
+}
+
+button {
+    margin-right: 20px;
+    height : 80px;
+    width : 180px;
+    border-radius: 40px;
+    background-color: black;
+    color: white;
+    align-items: center;
+    font-size: 27px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
